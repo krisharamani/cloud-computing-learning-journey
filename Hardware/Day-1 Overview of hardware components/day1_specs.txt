@@ -1,0 +1,56 @@
+CPU INFORMATION
+
+COM-
+Get-CimInstance Win32_Processor |
+Select-Object Name, NumberOfCores
+
+OUTPUT
+Name                                            NumberOfCores
+----                                            -------------
+AMD Ryzen 5 4600H with Radeon Graphics                      6
+
+RAM Information
+
+COM-
+Get-CimInstance Win32_ComputerSystem |
+Select-Object @{N="TotalRAM_GB";E={[math]::Round($_.TotalPhysicalMemory/1GB,2)}}
+
+OUTPUT
+TotalRAM_GB
+-----------
+      15.36
+
+Drive Information
+
+COM-
+Get-PhysicalDisk |
+Select-Object FriendlyName, Size
+
+OUTPUT
+FriendlyName                 Size
+------------                 ----
+ST1000LM035-1RK172  1000204886016
+KINGSTON SNV2S1000G 1000204886016
+
+GPU Information
+
+COM-
+Get-CimInstance Win32_VideoController |
+Select-Object Name
+
+OUTPUT-
+Name
+----
+NVIDIA GeForce GTX 1650
+AMD Radeon(TM) Graphics
+
+Motherboard Information
+COM-
+Get-CimInstance Win32_BaseBoard |
+Select-Object Manufacturer, Product
+
+OUTPUT
+Manufacturer Product
+------------ -------
+HP           87B1
+

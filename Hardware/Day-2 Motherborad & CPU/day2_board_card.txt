@@ -1,0 +1,25 @@
+DAY 2 - MOTHERBOARD CARD
+========================
+
+Motherboard maker: HP
+Motherboard model / board ID: 87B1
+Computer family: HP Pavilion Gaming Laptop 15-ec1000 series (family match inferred from the HP support listing; confirm exact product number in Windows).
+
+Form factor: Laptop-specific / proprietary notebook system board (not a standard ATX, micro-ATX, or Mini-ITX board).
+Chipset name: Not explicitly identified in the HP public support documentation located for this product family. Do not substitute an unverified chipset label.
+
+BIOS / UEFI version: PENDING - read from this PC
+BIOS / UEFI date: PENDING - read from this PC
+
+How to complete the BIOS fields (Windows PowerShell):
+Get-CimInstance Win32_BIOS | Select-Object SMBIOSBIOSVersion, ReleaseDate
+
+The ReleaseDate may be displayed as a timestamp. Copy the BIOS version and date exactly from the command output.
+
+Source notes:
+- HP official support page: HP Pavilion Gaming 15-ec1000 Laptop PC series - Setup and User Guides:
+  https://support.hp.com/in-en/product/setup-user-guides/hp-pavilion-gaming-15-ec1000-laptop-pc-series/32612064
+- The HP support page identifies the product family and provides its manuals/guides. The accessible HP documentation did not explicitly state a motherboard chipset name or a standard board form-factor designation; therefore those details are marked transparently rather than guessed.
+- Windows system inventory supplied for Day 1 reports baseboard manufacturer HP and product 87B1.
+
+No PC opening or internal inspection was performed.

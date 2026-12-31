@@ -1,0 +1,39 @@
+AFTER INVENTORY
+PC: HP Pavilion Gaming Laptop 15-ec1000 series
+Purpose: Record the hardware inventory AFTER RAM reseating.
+
+IMPORTANT:
+This is a capture template, not proof that RAM was physically reseated.
+Run the commands below on the same PC after the trainer-supervised reseating,
+then replace each placeholder with the actual PowerShell output.
+
+1) RAM MODULES
+Command:
+Get-CimInstance Win32_PhysicalMemory | Select-Object DeviceLocator,BankLabel,Capacity,SMBIOSMemoryType,Speed,ConfiguredClockSpeed
+
+Output:
+[Paste the actual command output here]
+
+
+2) PHYSICAL DRIVES
+Command:
+Get-PhysicalDisk | Select-Object FriendlyName,MediaType,BusType,Size,HealthStatus
+
+Output:
+[Paste the actual command output here]
+
+
+3) CPU
+Command:
+Get-CimInstance Win32_Processor | Select-Object Name
+
+Output:
+[Paste the actual command output here]
+
+
+4) GPU
+Command:
+Get-CimInstance Win32_VideoController | Select-Object Name
+
+Output:
+[Paste the actual command output here]

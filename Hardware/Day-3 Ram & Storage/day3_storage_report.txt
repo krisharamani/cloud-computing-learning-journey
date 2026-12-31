@@ -1,0 +1,71 @@
+DAY 3 STORAGE REPORT
+PC HARDWARE PASSPORT
+
+Fictional Business: Shree Annapurna Kirana Stores
+Business Type: Three-branch kirana (grocery) chain
+PC Role: Main billing computer
+
+1. PHYSICAL DRIVE DETAILS
+-------------------------
+
+Drive 1
+- Model / FriendlyName: ST1000LM035-1RK172
+- Capacity reported by Windows: 931.51 GB
+- Drive type (MediaType): HDD
+- Interface (BusType): SATA
+- Health status: Healthy
+
+Drive 2
+- Model / FriendlyName: KINGSTON SNV2S1000G
+- Capacity reported by Windows: 931.51 GB
+- Drive type (MediaType): SSD
+- Interface (BusType): NVMe
+- Health status: Healthy
+
+2. DRIVE SUMMARY
+----------------
+- Total physical drives detected: 2
+- HDD drives: 1
+- SSD drives: 1
+- SATA drives: 1
+- NVMe drives: 1
+- Combined capacity reported: 1863.02 GB
+- Health status: Both drives reported as Healthy
+
+3. COMMAND OUTPUT CROSS-CHECK
+-----------------------------
+The following Windows commands were used:
+
+Get-PhysicalDisk |
+Select-Object FriendlyName, MediaType, BusType, Size, HealthStatus
+
+Get-CimInstance Win32_DiskDrive |
+Select-Object Model, Size, InterfaceType, MediaType
+
+The Get-PhysicalDisk output identified:
+- ST1000LM035-1RK172 as HDD / SATA / Healthy.
+- KINGSTON SNV2S1000G as SSD / NVMe / Healthy.
+
+The Win32_DiskDrive cross-check returned the same two model names.
+Its InterfaceType values were IDE for ST1000LM035-1RK172 and SCSI
+for KINGSTON SNV2S1000G. These are the values reported by that
+separate Windows interface; the SATA and NVMe classifications above
+are taken from Get-PhysicalDisk BusType.
+
+4. UNSPECIFIED VALUES AND MANUFACTURER CHECK
+--------------------------------------------
+No drive showed MediaType or BusType as Unspecified in the supplied
+Get-PhysicalDisk output. Therefore, no manufacturer-specification
+cross-check was required for an Unspecified drive.
+
+5. DATA SOURCE AND NOTES
+------------------------
+All drive models, capacities, media types, bus types and health
+statuses in this report are based on the user's Windows PowerShell
+output.
+
+Capacity is recorded as Windows displayed it after conversion from
+bytes to GB using 1 GB = 1,073,741,824 bytes.
+
+This report records software-reported information and does not
+substitute physical-label or sticker information.

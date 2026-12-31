@@ -1,0 +1,34 @@
+SURAT LOOM & WEAVE STUDIO
+PC HARDWARE PASSPORT - DAY 4
+GPU REPORT
+========================================
+
+Workstation: HP Laptop
+Studio: Surat Loom & Weave Studio
+
+GPU 1
+----------------------------------------
+GPU Name: AMD Radeon(TM) Graphics
+GPU Type: Integrated
+Dedicated Video Memory: 496 MB
+Display Memory: 8362 MB
+Driver Version: 27.20.15002.11002
+Driver Date: 23-04-2021
+Screen Resolution: 1920 x 1080
+Refresh Rate: 60 Hz
+
+GPU 2
+----------------------------------------
+GPU Name: NVIDIA GeForce GTX 1650
+GPU Type: Dedicated
+Dedicated Video Memory: 3937 MB (approximately 4 GB)
+Display Memory: 11803 MB
+Driver Version: 32.0.15.8183
+Driver Date: 04-11-2025
+Screen Resolution: Unknown in DxDiag
+Refresh Rate: Unknown in DxDiag
+
+========================================
+Source: Windows DirectX Diagnostic Tool (DxDiag)
+Note: NVIDIA display mode is not reported in DxDiag.
+========================================

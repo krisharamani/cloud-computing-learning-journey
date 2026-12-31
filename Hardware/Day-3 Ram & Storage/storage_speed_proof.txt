@@ -1,0 +1,6 @@
+STORAGE SPEED PROOF
+Drive: C:
+Test File Size: 1 GB
+Copy Time: 1.077 seconds
+Copy Speed: 951.19 MB/s
+Formula: 1024 / Copy Time

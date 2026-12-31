@@ -1,0 +1,4 @@
+cpu_model,socket,cores,threads,base_clock,fits_your_board
+AMD Ryzen 5 4600H,soldered,6,12,3.0 GHz,yes
+AMD Ryzen 7 4800H,soldered,8,16,2.9 GHz,no
+AMD Ryzen 7 5800X,AM4,8,16,3.8 GHz,no

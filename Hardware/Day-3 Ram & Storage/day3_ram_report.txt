@@ -1,0 +1,57 @@
+DAY 3 RAM REPORT
+PC HARDWARE PASSPORT
+
+Fictional Business: Shree Annapurna Kirana Stores
+Business Type: Three-branch kirana (grocery) chain
+PC Role: Main billing computer
+
+1. RAM MODULE DETAILS
+---------------------
+
+Module 1
+- Slot label (DeviceLocator): Bottom - Slot 1 (left)
+- Bank label: P0 CHANNEL A
+- Capacity: 8 GB
+- DDR generation: DDR4
+- SMBIOSMemoryType reported by Windows: 26
+- Rated speed (Speed): 3200 MHz
+- Configured clock speed: 3200 MHz
+
+Module 2
+- Slot label (DeviceLocator): Bottom - Slot 2 (right)
+- Bank label: P0 CHANNEL B
+- Capacity: 8 GB
+- DDR generation: DDR4
+- SMBIOSMemoryType reported by Windows: 26
+- Rated speed (Speed): 3200 MHz
+- Configured clock speed: 3200 MHz
+
+2. SLOT UTILIZATION
+-------------------
+- Total RAM slots reported by Windows: 2
+- RAM slots used: 2
+- RAM slots free: 0
+- Slot utilization: 2 out of 2 slots used
+
+3. INSTALLED MEMORY SUMMARY
+---------------------------
+- Total installed RAM: 16 GB
+- Memory type: DDR4
+- Reported module speed: 3200 MHz
+- Channel labels: P0 CHANNEL A and P0 CHANNEL B
+
+4. DATA SOURCE AND NOTES
+------------------------
+The details above were collected using Windows PowerShell and the
+Get-CimInstance Win32_PhysicalMemory and Win32_PhysicalMemoryArray
+commands.
+
+The DDR generation is interpreted from the Windows SMBIOSMemoryType
+value: 26 = DDR4.
+
+This report records the values reported by Windows software. It does
+not use or assume information from physical RAM stickers.
+
+Note: The supplied PowerShell output shows two installed modules and
+two total memory devices supported/reported by the memory array.
+Therefore, both reported slots are occupied.

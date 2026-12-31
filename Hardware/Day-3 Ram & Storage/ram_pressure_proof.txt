@@ -1,0 +1,21 @@
+RAM PRESSURE PROOF
+Date: 12/29/2026 12:26:48
+Total RAM: 15733 MB
+===== IDLE READINGS =====
+Available RAM: 8855 MB | Memory Used: 43.72% | Pages/sec: 24.45
+Available RAM: 8828 MB | Memory Used: 43.89% | Pages/sec: 0.5
+Available RAM: 8837 MB | Memory Used: 43.83% | Pages/sec: 0
+Available RAM: 8839 MB | Memory Used: 43.82% | Pages/sec: 0.5
+Available RAM: 8838 MB | Memory Used: 43.83% | Pages/sec: 0
+===== LOAD READINGS =====
+Available RAM: 8835 MB | Memory Used: 43.84% | Pages/sec: 426.78
+Available RAM: 8837 MB | Memory Used: 43.83% | Pages/sec: 0.5
+Available RAM: 8820 MB | Memory Used: 43.94% | Pages/sec: 0
+Available RAM: 8837 MB | Memory Used: 43.83% | Pages/sec: 0
+Available RAM: 8847 MB | Memory Used: 43.77% | Pages/sec: 0.99
+===== LOAD READINGS (80% TARGET) =====
+Available RAM: 8782 MB | Memory Used: 44.18% | Pages/sec: 0
+Available RAM: 8784 MB | Memory Used: 44.17% | Pages/sec: 0
+Available RAM: 8786 MB | Memory Used: 44.16% | Pages/sec: 0
+Available RAM: 8786 MB | Memory Used: 44.16% | Pages/sec: 0.5
+Available RAM: 8788 MB | Memory Used: 44.14% | Pages/sec: 0

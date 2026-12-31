@@ -1,0 +1,45 @@
+# SLOT USAGE MAP
+
+System: HP Pavilion Gaming Laptop 15-ec1000 series
+Motherboard: HP 87B1
+CPU: AMD Ryzen 5 4600H with Radeon Graphics
+Evidence: Windows PowerShell output supplied by user and HP Pavilion Gaming 15-ec1000 service documentation.
+
+Note: No laptop disassembly was performed. Slot status is marked UNKNOWN wherever the supplied Windows output and available documentation cannot confirm physical occupancy.
+
+## RAM
+
+1. RAM slot 1 — UNKNOWN
+   Evidence: Windows reports total physical RAM of 15.36 GB. The supplied output does not show individual RAM modules or slot occupancy.
+
+2. RAM slot 2 — UNKNOWN
+   Evidence: The supplied output does not identify whether one or both RAM slots are occupied. Total RAM capacity alone cannot confirm slot usage.
+
+## M.2
+
+3. M.2 NVMe SSD connection — USED
+   Evidence: Get-PhysicalDisk identifies KINGSTON SNV2S1000G, approximately 1 TB. This is an NVMe SSD, confirming an installed NVMe drive.
+
+4. M.2 WLAN/Wi-Fi slot — UNKNOWN
+   Evidence: The supplied Windows output does not separately identify the physical WLAN slot occupancy.
+
+## SATA
+
+5. 2.5-inch SATA drive connection — USED
+   Evidence: Get-PhysicalDisk identifies ST1000LM035-1RK172, approximately 1 TB. This model is a 2.5-inch SATA HDD.
+
+6. Additional SATA ports/connectors — UNKNOWN
+   Evidence: The supplied output identifies the installed HDD but does not show the number or occupancy of any additional SATA connectors.
+
+## PCIe
+
+7. Separate PCIe expansion slot(s) — UNKNOWN / NOT DOCUMENTED
+   Evidence: The supplied GPU output identifies NVIDIA GeForce GTX 1650 and AMD Radeon Graphics. It does not establish the presence or occupancy of separate user-accessible PCIe expansion slots. The M.2 NVMe connection is counted separately above.
+
+## IMPORTANT
+
+- No slot is marked FREE without supporting evidence.
+- Total RAM capacity does not prove individual RAM slot occupancy.
+- The installed NVMe SSD and SATA HDD confirm two used storage connections.
+- UNKNOWN is used wherever the supplied evidence cannot confirm the physical slot status.
+- No laptop disassembly was performed.

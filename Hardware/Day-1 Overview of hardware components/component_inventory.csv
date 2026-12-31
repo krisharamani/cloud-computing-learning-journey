@@ -1,0 +1,7 @@
+component,make_model,key_spec,user_replaceable
+motherboard,HP 87B1,HP laptop motherboard; board ID reported by Windows,no
+CPU,AMD Ryzen 5 4600H with Radeon Graphics,6 cores,no
+RAM,Installed memory (make/model not reported),15.36 GB usable/physical memory reported; module type and slot configuration not reported,no
+storage,Seagate ST1000LM035-1RK172; Kingston SNV2S1000G,"Two drives reported, each approximately 1 TB; Seagate HDD and Kingston NVMe SSD",no
+GPU,NVIDIA GeForce GTX 1650; AMD Radeon(TM) Graphics,Dedicated NVIDIA GPU plus integrated AMD graphics,no
+power source,HP AC adapter (exact model not provided),"External laptop power adapter; voltage, current and wattage must be copied from adapter label",yes

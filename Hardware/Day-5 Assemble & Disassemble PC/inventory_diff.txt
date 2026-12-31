@@ -1,0 +1,11 @@
+RAM RESEAT INVENTORY COMPARISON
+
+Status: NOT VERIFIED
+
+The before_inventory.txt and after_inventory.txt files were not available in the current session, so a comparison could not be performed. An empty diff must not be claimed without comparing the actual files.
+
+To generate the real diff on your PC, place before_inventory.txt and after_inventory.txt in the same folder and run:
+
+Compare-Object (Get-Content .\before_inventory.txt) (Get-Content .\after_inventory.txt) | Out-File .\inventory_diff.txt
+
+If Compare-Object returns no output, the files are identical. If it returns differences, inventory_diff.txt will contain them.

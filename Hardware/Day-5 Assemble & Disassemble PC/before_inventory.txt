@@ -1,0 +1,77 @@
+BEFORE INVENTORY - PC HARDWARE PASSPORT
+System: HP Pavilion Gaming Laptop 15-ec1000 series
+Motherboard: HP 87B1
+Operating system / shell: Windows PowerShell
+
+NOTE:
+This baseline is compiled from the hardware inventory details already
+provided for this PC. The command examples are shown above their
+corresponding reported results. Run the commands again if a fresh,
+timestamped capture from the PC is required.
+
+============================================================
+1. RAM MODULES
+============================================================
+
+Command:
+Get-CimInstance Win32_PhysicalMemory | Select-Object DeviceLocator, BankLabel, Capacity, SMBIOSMemoryType, Speed, ConfiguredClockSpeed
+
+Reported output:
+DeviceLocator          BankLabel       Capacity      SMBIOSMemoryType Speed ConfiguredClockSpeed
+------------           ---------       --------      ---------------- ----- --------------------
+Bottom - Slot 1 (left) P0 CHANNEL A    8589934592    26               3200  3200
+Bottom - Slot 2 (right) P0 CHANNEL B   8589934592    26               3200  3200
+
+Summary:
+- 2 x 8 GB RAM modules
+- Total installed RAM: 16 GB
+- Memory generation: DDR4 (SMBIOSMemoryType 26)
+- Reported speed: 3200 MHz
+- Both reported RAM slots are occupied
+
+============================================================
+2. DRIVES
+============================================================
+
+Command:
+Get-PhysicalDisk | Select-Object FriendlyName, MediaType, BusType, Size, HealthStatus
+
+Reported output:
+FriendlyName          MediaType BusType Size                  HealthStatus
+------------          --------- ------- ----                  ------------
+ST1000LM035-1RK172    HDD       SATA   approximately 1 TB     Healthy
+KINGSTON SNV2S1000G   SSD       NVMe   approximately 1 TB     Healthy
+
+Summary:
+- ST1000LM035-1RK172: SATA HDD, approximately 1 TB
+- KINGSTON SNV2S1000G: NVMe SSD, approximately 1 TB
+- Total physical drives detected: 2
+
+============================================================
+3. CPU
+============================================================
+
+Command:
+Get-CimInstance Win32_Processor | Select-Object Name
+
+Reported output:
+Name
+----
+AMD Ryzen 5 4600H with Radeon Graphics
+
+============================================================
+4. GPU
+============================================================
+
+Command:
+Get-CimInstance Win32_VideoController | Select-Object Name
+
+Reported output:
+Name
+----
+NVIDIA GeForce GTX 1650
+AMD Radeon(TM) Graphics
+
+============================================================
+END OF BEFORE INVENTORY
+============================================================
